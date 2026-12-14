@@ -1,0 +1,10 @@
+// Metadata
+Description={single_set_test}
+Source={ARCADE Testinput}
+Cycles={1}
+Crossbar_size={(1,1)}
+Inputs={}
+Outputs={}
+
+// Algorithm Description
+SET [0]  [0]

@@ -1,0 +1,90 @@
+{
+    "CIRCUIT": {
+        "CROSSBAR": {
+            "1T1R": true,
+            "PULL_RESISTOR": false,
+            "NETLIST_NAME": "memsim_sdc"
+        },
+        "TIMINGS": {
+            "T_CYCLE": 2e-05,
+            "T_PULSE": 1e-05,
+            "T_RISE": 1e-09,
+            "T_FALL": 1e-09
+        },
+        "VOLTAGES": {
+            "V_GND": 0,
+            "V_SET": 1,
+            "V_RESET": -2,
+            "V_ENABLE": 1,
+            "V_MAGIC_NOT": 0.45,
+            "V_MAGIC_NOR": 0.45,
+            "V_MAGIC_NIMP_ANT": -0.45,
+            "V_MAGIC_NIMP_CONS": -0.25,
+            "V_FELIX_OR": 0.5,
+            "V_FELIX_NOR": 0.7,
+            "V_FELIX_MIN": 0.7,
+            "V_FELIX_NAND": 0.33,
+            "V_IMPLY_COND": 0.8,
+            "V_IMPLY_SET": 1,
+            "V_TMSL_VDD": -1,
+            "V_TMSL_R": -0.5,
+            "V_ISO_FACTOR": 0.5
+        }
+    },
+    "SIMULATION": {
+        "INPUTS": {
+            "RUN_TYPE": "ALL"
+        },
+        "MODEL_VARIATION_TYPE": "NONE",
+        "SPICE": {
+            "TIMEOUT": 120,
+            "RELTOL": 0.001
+        },
+        "MODEL_PARAMETER": {
+            "v_off": {
+                "mean": 0.34,
+                "std": 0.01
+            },
+            "v_on": {
+                "mean": -0.2145,
+                "std": 0.01
+            },
+            "R_off": {
+                "mean": 180000,
+                "std": 9000
+            },
+            "R_on": {
+                "mean": 13907.9,
+                "std": 2000.0
+            },
+            "k_off": {
+                "mean": 0.0124,
+                "std": 200e-6
+            },
+            "k_on": {
+                "mean": -0.0023,
+                "std": 2e-6
+            },
+            "alpha_off": {
+                "mean": 2
+            },
+            "alpha_on": {
+                "mean": 2
+            },
+            "w_off": {
+                "mean": 3e-09
+            },
+            "w_on": {
+                "mean": 0
+            },
+            "theta_off": {
+                "mean": 705.433e-09,
+                "std": 40e-9
+            },
+            "theta_on": {
+                "mean": 1013.65e-09,
+                "std": 60e-9
+            }
+        }
+    }
+}

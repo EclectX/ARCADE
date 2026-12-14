@@ -1,0 +1,87 @@
+{
+    "CIRCUIT": {
+        "TIMINGS": {
+            "T_CYCLE": 6e-05,
+            "T_PULSE": 2e-05
+        },
+        "CROSSBAR": {
+            "1T1R": true,
+            "PULL_RESISTOR": true,
+            "PULL_RESISTANCE": 40000.0,
+            "NETLIST_NAME": "vteam"
+        },
+        "VOLTAGES": {
+            "V_SET": 2,
+            "V_RESET": -2,
+            "V_MAGIC_NOT": 0.7,
+            "V_MAGIC_NOR": 0.8,
+            "V_FELIX_OR": 0.9,
+            "V_IMPLY_COND": 0.9,
+            "V_IMPLY_SET": 1
+        }
+    },
+    "SIMULATION": {
+        "INPUTS": {
+            "RUN_TYPE": "ALL"
+        },
+        "MODEL_PARAMETER": {
+            "v_off": {
+                "mean": 0.7,
+                "std": 0.0014
+            },
+            "v_on": {
+                "mean": -0.01,
+                "std": 0.0002
+            },
+            "R_off": {
+                "mean": 1000000.0,
+                "std": 100000.0
+            },
+            "R_on": {
+                "mean": 10000.0,
+                "std": 1000.0
+            },
+            "k_off": {
+                "mean": 0.01,
+                "std": 0.001
+            },
+            "k_on": {
+                "mean": -5e-10,
+                "std": 5e-11
+            },
+            "alpha_off": {
+                "mean": 3,
+                "std": 0.1
+            },
+            "alpha_on": {
+                "mean": 3,
+                "std": 0.1
+            },
+            "w_off": {
+                "mean": 3e-09,
+                "std": 3e-10
+            },
+            "w_on": {
+                "mean": 0,
+                "std": 3e-10
+            },
+            "w_c": {
+                "mean": 1e-10,
+                "std": 1e-11
+            },
+            "a_off": {
+                "mean": 3e-09,
+                "std": 3e-10
+            },
+            "a_on": {
+                "mean": 0,
+                "std": 3e-10
+            }
+        },
+        "PARALLEL": true,
+        "N_JOBS": 4
+    },
+    "PLOTTING": {
+        "enable": true
+    }
+}

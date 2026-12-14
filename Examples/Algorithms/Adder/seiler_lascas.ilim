@@ -1,0 +1,29 @@
+// Metadata
+Description={exact_seiler}
+Source={ATOMIC Format Testinput (https://doi.org/10.1109/SMACD65553.2025.11092103)}
+Cycles={20}
+Crossbar_size={(1, 6)}
+Inputs={a=(0,0), b=(0,1), c=(0,2)}
+Outputs={out0=(0,0), out1=(0,1), out2=(0,2)}
+
+// Algorithm Description
+RSET [3, 4, 5] [0]
+IMPL 0 3 [0]
+IMPL 1 4 [0]
+IMPL 3 1 [0]
+IMPL 0 4 [0]
+RSET [3] [0]
+IMPL 2 3 [0]
+IMPL 4 2 [0]
+IMPL 1 5 [0]
+IMPL 4 5 [0]
+IMPL 5 3 [0]
+RSET [5] [0]
+IMPL 2 5 [0]
+IMPL 1 5 [0]
+IMPL 1 2 [0]
+RSET [1] [0]
+IMPL 3 1 [0]
+IMPL 2 1 [0]
+RSET [2] [0]
+IMPL 5 2 [0]

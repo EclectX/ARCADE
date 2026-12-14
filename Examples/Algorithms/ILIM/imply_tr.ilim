@@ -1,0 +1,13 @@
+// Metadata
+Description={imply_tr}
+Source={ARCADE Testinput}
+Cycles={4}
+Crossbar_size={(2, 4)}
+Inputs={}
+Outputs={}
+
+// Algorithm Description
+SET.T [1]  [1]
+SET.T [0]  [2]
+SET.T [0, 1]  [3]
+IMPL.T 0 1  [0, 1, 2, 3]

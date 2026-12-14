@@ -1,0 +1,17 @@
+// Metadata
+Description={set_reset_tr}
+Source={ARCADE Testinput}
+Cycles={8}
+Crossbar_size={(3, 4)}
+Inputs={}
+Outputs={}
+
+// Algorithm Description
+SET.T [0, 1, 2]  [0]
+SET.T [0, 1, 2]  [1]
+SET.T [0, 1, 2]  [2]
+SET.T [0, 1, 2]  [3]
+RSET.T [0, 1, 2]  [0]
+RSET.T [0, 1, 2]  [1]
+RSET.T [0, 1, 2]  [2]
+RSET.T [0, 1, 2]  [3]

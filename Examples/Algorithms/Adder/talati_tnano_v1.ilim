@@ -1,0 +1,25 @@
+// Metadata
+Description={MAGIC FullAdder v1}
+Source={10.1109/TNANO.2016.2570248}
+Cycles={16}
+Crossbar_size={(4, 7)}
+Inputs={A=(0,0), B=(1,0), C=(2,0)}
+Outputs={Sum=(3,6), Cout=(3,2)}
+
+// Algorithm Description
+SET [1, 2, 3, 4, 5, 6]  [0, 1, 2, 3]
+MNOT 0 3 [0, 1, 2]
+MNOT 3 4 [0]
+MNOT.T 0 2 [4]
+MNOT 4 1 [2]
+MNOT 3 5 [1]
+MNOT.T 1 0 [5]
+MNOT 5 1 [0]
+MNOT 3 6 [2]
+MNOT.T 2 1 [6]
+MNOT 6 1 [1]
+MNOR2 0 1 2 [0, 1, 2]
+MNOR3.T 0 1 2 3 [1, 2, 3]
+MNOR2 1 2 4 [3]
+MNOR2 3 4 5 [3]
+MNOR2 4 5 6 [3]

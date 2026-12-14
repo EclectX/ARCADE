@@ -1,0 +1,72 @@
+{
+    "CIRCUIT": {
+        "VOLTAGES": {
+            "V_GND": 0,
+            "V_SET": 2,
+            "V_RESET": -1,
+            "V_ENABLE": 1,
+            "V_MAGIC_NOT": 0.8,
+            "V_MAGIC_NOR": 0.8
+        },
+        "CROSSBAR": {
+            "NETLIST_NAME": "memsim_ecm",
+            "1T1R": true,
+            "PULL_RESISTOR": false
+        },
+        "TIMINGS": {
+            "T_CYCLE": 2e-05,
+            "T_PULSE": 1e-05,
+            "T_RISE": 1e-09,
+            "T_FALL": 1e-09
+        },
+        "SWITCHING": {
+            "R_ON": 1.0,
+            "R_OFF": 1000000.0,
+            "V_T": 0.5
+        }
+    },
+    "SIMULATION": {
+        "INPUTS": {
+            "RUN_TYPE": "MONTE_CARLO",
+            "MONTE_CARLO_RUNS": 20
+        },
+        "MODEL_VARIATION_TYPE": "NONE",
+        "PARALLEL": true,
+        "N_JOBS": 2,
+        "MODEL_PARAMETER": {
+            "v_off": {
+                "mean": 1.56
+            },
+            "v_on": {
+                "mean": -0.39
+            },
+            "R_off": {
+                "mean": 1933.15
+            },
+            "R_on": {
+                "mean": 174
+            },
+            "k_off": {
+                "mean": 0.406488
+            },
+            "k_on": {
+                "mean": -0.06237
+            },
+            "alpha_off": {
+                "mean": 2
+            },
+            "alpha_on": {
+                "mean": 2
+            },
+            "w_off": {
+                "mean": 3e-09
+            },
+            "w_on": {
+                "mean": 0
+            }
+        }
+    },
+    "ANALYSIS": {
+        "STATE_THRESHOLD": 0.66
+    }
+}

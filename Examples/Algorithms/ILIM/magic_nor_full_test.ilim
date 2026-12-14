@@ -1,0 +1,14 @@
+// Metadata
+Description={magic_nor_full_test}
+Source={ARCADE Testinput}
+Cycles={5}
+Crossbar_size={(4, 3)}
+Inputs={}
+Outputs={}
+
+// Algorithm Description
+SET [2]  [0]
+SET [1, 2]  [1]
+SET [0, 2]  [2]
+SET [0, 1, 2]  [3]
+MNOR2 0 1 2 [0, 1, 2, 3]

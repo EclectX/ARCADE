@@ -1,0 +1,90 @@
+{
+    "CIRCUIT": {
+        "CROSSBAR": {
+            "NETLIST_NAME": "vteam",
+            "1T1R": true,
+            "PULL_RESISTOR": false
+        },
+        "TIMINGS": {
+            "T_CYCLE": 2e-05,
+            "T_PULSE": 1e-05,
+            "T_RISE": 1e-09,
+            "T_FALL": 1e-09
+        },
+        "VOLTAGES": {
+            "V_GND": 0,
+            "V_SET": 2,
+            "V_RESET": -2,
+            "V_ENABLE": 1,
+            "V_MAGIC_NOT": 0.7,
+            "V_MAGIC_NOR": 0.9,
+            "V_MAGIC_NIMP_ANT": -0.9,
+            "V_MAGIC_NIMP_CONS": -0.45,
+            "V_FELIX_OR": 1,
+            "V_FELIX_NOR": 0.7,
+            "V_FELIX_MIN": 0.7,
+            "V_FELIX_NAND": 0.8,
+            "V_IMPLY_COND": 0.9,
+            "V_IMPLY_SET": 1,
+            "V_TMSL_VDD": -1,
+            "V_TMSL_R": -0.5,
+            "V_ISO_FACTOR": 0.5
+        }
+    },
+    "SIMULATION": {
+        "MODEL_PARAMETER": {
+            "v_off": {
+                "mean": 0.7,
+                "std": 0.0014
+            },
+            "v_on": {
+                "mean": -0.01,
+                "std": 0.0002
+            },
+            "R_off": {
+                "mean": 1000000.0,
+                "std": 100000.0
+            },
+            "R_on": {
+                "mean": 10000.0,
+                "std": 1000.0
+            },
+            "k_off": {
+                "mean": 0.01,
+                "std": 0.001
+            },
+            "k_on": {
+                "mean": -5e-10,
+                "std": 5e-11
+            },
+            "alpha_off": {
+                "mean": 3,
+                "std": 0.1
+            },
+            "alpha_on": {
+                "mean": 3,
+                "std": 0.1
+            },
+            "w_off": {
+                "mean": 3e-09,
+                "std": 3e-10
+            },
+            "w_on": {
+                "mean": 0,
+                "std": 3e-10
+            },
+            "w_c": {
+                "mean": 1e-10,
+                "std": 1e-11
+            },
+            "a_off": {
+                "mean": 3e-09,
+                "std": 3e-10
+            },
+            "a_on": {
+                "mean": 0,
+                "std": 3e-10
+            }
+        }
+    }
+}

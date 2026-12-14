@@ -1,0 +1,44 @@
+from Algorithm.MicroOperations.MicroInstruction import MicroInstruction
+
+
+class MAGIC_NOT(MicroInstruction):
+    mnemonic = "MNOT"
+    syntax = r"^\s*\d+\s+\d+\s*\[[\d,\s]+\]\s*$"  # MNEMONIC col_in col_out [slice1,slice2,...]
+
+    def __init__(
+        self,
+        input_column: int,
+        output_column: int,
+        rows: list[int] = [0],
+        transpose=False,
+    ):
+        super().__init__(
+            [input_column],
+            [output_column],
+            rows,
+            transpose=transpose,
+        )
+        self.output_init_state = 1
+
+    @classmethod
+    def from_ilim(cls, ilim_str: str, tr: bool) -> MicroInstruction:
+        input_column = int(ilim_str.split()[0])
+        output_column = int(ilim_str.split()[1])
+        rest = ilim_str.split(maxsplit=2)[2]  # Get the part of the string containing rows
+        rows = [int(r) for r in rest.strip("[]").replace(",", " ").split()]
+        return cls(input_column, output_column, rows, transpose=tr)
+
+    def logic(self, input_values: list[int], output_values: list[int]):
+        # if output is 1, logic is NOT, else output is unchanged
+        input_new = input_values
+        output_new = [int(not input_values[0])] if output_values[0] == 1 else [output_values[0]]
+        return [input_new], [output_new]
+
+    def get_voltages(self, op_config):
+        voltages = super().get_voltages(op_config)
+        voltages[f"{self.col_prefix}_{self.input_columns[0]}"] = self.sign * op_config["V_MAGIC_NOT"]
+        voltages[f"{self.col_prefix}_{self.output_columns[0]}"] = self.sign * op_config["V_GND"]
+        return voltages
+
+    def get_iso_voltage(self, op_config):
+        return self.sign * op_config["V_MAGIC_NOT"] * op_config["V_ISO_FACTOR"]

@@ -1,0 +1,17 @@
+// Metadata
+Name={arcade_demo}
+Description={ARCADE Demo: Mixed-Logic Half-Adder}
+Source={EclectX}
+Cycles={7}
+Crossbar_size={(3, 3)}
+Inputs={A=(0,0), B=(0,1)}
+Outputs={SUM=(2,1), COUT=(1,2)}
+
+// Algorithm Description
+SET.T [0, 1] [2] // Initialise (0,2) and (1, 2) to 1
+SET [0, 1] [1]  // Initialise (1,0) and (1, 1) to 1
+MNOT.T 0 1 [0, 1]
+MNOR2 0 1 2 [0, 1]
+RSET [0, 1, 2] [2]
+FOR2.T 0 1 2 [2]
+IMPL 2 1 [2]

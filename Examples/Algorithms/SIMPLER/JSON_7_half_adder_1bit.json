@@ -1,0 +1,19 @@
+{
+    "Benchmark": "half_adder_1bit_7",
+    "Row size": 7,
+    "Number of Gates": 5,
+    "Inputs": "{A(0),B(1)}",
+    "Outputs": "{S(2),Cout(4)}",
+    "Number of Inputs": 2,
+    "Number of outputs": 2,
+    "Total cycles": 5,
+    "Reuse cycles": 0,
+    "Execution sequence": {
+        "T0": "Initialization(Ron){'INIT_CYCLE(2)','INIT_CYCLE(3)','INIT_CYCLE(4)','INIT_CYCLE(5)','INIT_CYCLE(6)'}",
+        "T1": "n4(6)=inv1{A(0)}",
+        "T2": "n5(5)=inv1{B(1)}",
+        "T3": "Cout(4)=nor2{n5(5),n4(6)}",
+        "T4": "n7(3)=nor2{B(1),A(0)}",
+        "T5": "S(2)=nor2{n7(3),Cout(4)}"
+    }
+}

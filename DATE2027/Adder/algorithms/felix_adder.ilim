@@ -1,0 +1,17 @@
+// Metadata
+Description={FELIX 1 Bit FA}
+Source={https://doi.org/10.1145/3240765.3240811}
+Cycles={8}
+Crossbar_size={(1, 7)}
+Inputs={A=(0,0), B=(0,1), Cin=(0,2)}
+Outputs={S=(0,4), Cout=(0,6)}
+
+// Algorithm Description
+SET [5, 6] [0]
+RSET [3, 4] [0]
+FOR2 0 1 3 [0] 
+FNND2 0 1 3 [0] 
+FOR2 2 3 4 [0] 
+FNND2 2 3 4 [0]
+FMIN3 0 1 2 5 [0]
+MNOT 5 6 [0]

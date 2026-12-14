@@ -1,0 +1,27 @@
+{
+    "Benchmark": "c17_18",
+    "Row size": 18,
+    "Number of Gates": 13,
+    "Inputs": "{N1(0),N2(1),N3(2),N6(3),N7(4)}",
+    "Outputs": "{N22(9),N23(5)}",
+    "Number of Inputs": 5,
+    "Number of outputs": 2,
+    "Total cycles": 13,
+    "Reuse cycles": 0,
+    "Execution sequence": {
+        "T0": "Initialization(Ron){'INIT_CYCLE(5)','INIT_CYCLE(6)','INIT_CYCLE(7)','INIT_CYCLE(8)','INIT_CYCLE(9)','INIT_CYCLE(10)','INIT_CYCLE(11)','INIT_CYCLE(12)','INIT_CYCLE(13)','INIT_CYCLE(14)','INIT_CYCLE(15)','INIT_CYCLE(16)','INIT_CYCLE(17)'}",
+        "T1": "new_n8(17)=inv1{N1(0)}",
+        "T2": "new_n9(16)=inv1{N3(2)}",
+        "T3": "new_n10(15)=nor2{new_n9(16),new_n8(17)}",
+        "T4": "new_n12(14)=inv1{N6(3)}",
+        "T5": "new_n13(13)=nor2{new_n12(14),new_n9(16)}",
+        "T6": "new_n11(12)=inv1{N2(1)}",
+        "T7": "new_n14(11)=nor2{new_n13(13),new_n11(12)}",
+        "T8": "new_n15(10)=nor2{new_n14(11),new_n10(15)}",
+        "T9": "N22(9)=inv1{new_n15(10)}",
+        "T10": "new_n17(8)=inv1{N7(4)}",
+        "T11": "new_n18(7)=nor2{new_n13(13),new_n17(8)}",
+        "T12": "new_n19(6)=nor2{new_n18(7),new_n14(11)}",
+        "T13": "N23(5)=inv1{new_n19(6)}"
+    }
+}

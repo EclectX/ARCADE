@@ -1,0 +1,83 @@
+{
+    "CIRCUIT": {
+        "CROSSBAR": {
+            "NETLIST_NAME": "vteam",
+            "1T1R": true,
+            "PULL_RESISTOR": true,
+            "PULL_RESISTANCE": 40000.0
+        },
+        "TIMINGS": {
+            "T_CYCLE": 6e-05,
+            "T_PULSE": 3e-05,
+            "T_RISE": 1e-09,
+            "T_FALL": 1e-09
+        },
+        "VOLTAGES": {
+            "V_SET": 1,
+            "V_RESET": -2,
+            "V_MAGIC_NOT": 0.7,
+            "V_MAGIC_NOR": 0.7,
+            "V_IMPLY_COND": 0.9,
+            "V_IMPLY_SET": 1
+        },
+        "SWITCHING": {
+            "R_ON": 0.1,
+            "R_OFF": 100000000.0,
+            "V_T": 0.5
+        }
+    },
+    "SIMULATION": {
+        "INPUTS": {
+            "RUN_TYPE": "ALL"
+        },
+        "MODEL_VARIATION_TYPE": "NONE",
+        "SPICE": {
+            "TIMEOUT": 120,
+            "RELTOL": 0.001
+        },
+        "MODEL_PARAMETER": {
+            "v_off": {
+                "mean": 0.7
+            },
+            "v_on": {
+                "mean": -0.01
+            },
+            "R_off": {
+                "mean": 1000000.0
+            },
+            "R_on": {
+                "mean": 10000.0
+            },
+            "k_off": {
+                "mean": 0.01
+            },
+            "k_on": {
+                "mean": -5e-10
+            },
+            "alpha_off": {
+                "mean": 3
+            },
+            "alpha_on": {
+                "mean": 3
+            },
+            "w_off": {
+                "mean": 3e-09
+            },
+            "w_on": {
+                "mean": 0
+            },
+            "w_c": {
+                "mean": 1e-10
+            },
+            "a_off": {
+                "mean": 3e-09
+            },
+            "a_on": {
+                "mean": 0
+            }
+        }
+    },
+    "ANALYSIS": {
+        "STATE_THRESHOLD": 0.66
+    }
+}

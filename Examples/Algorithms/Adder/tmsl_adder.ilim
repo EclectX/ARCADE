@@ -1,0 +1,20 @@
+// Metadata
+Description={TMSL 1 Bit FA}
+Source={https://doi.org/10.1002/adma.201602418}
+Cycles={11}
+Crossbar_size={(1, 9)}
+Inputs={A=(0,0), B=(0,1), Cin=(0,2)}
+Outputs={S=(0,8), Cout=(0,7)}
+
+// Algorithm Description
+RSET [3, 4, 5, 6, 7, 8] [0]
+TNOR2 0 1 3 [0]
+TNOT 0 4 [0] 
+TNOT 1 4 [0] 
+TNOT 4 5 [0] 
+TBUF 3 5 [0]
+TNOR2 2 5 8 [0]
+TNOR2 3 8 7 [0]
+TNOT 5 6 [0]
+TNOT 2 6 [0]
+TNOT 6 8 [0]

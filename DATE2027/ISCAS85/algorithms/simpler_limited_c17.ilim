@@ -1,0 +1,23 @@
+// Metadata
+Description={c17_18}
+Source={SIMPLER Format Testinput (https://doi.org/10.1109/TCAD.2019.2931188)}
+Cycles={14}
+Crossbar_size={(1, 18)}
+Inputs={N1=(0,0), N2=(0,1), N3=(0,2), N6=(0,3), N7=(0,4)}
+Outputs={N22=(0,9), N23=(0,5)}
+
+// Algorithm Description
+SET [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17] [0]
+MNOT 0 17 [0]
+MNOT 2 16 [0]
+MNOR2 16 17 15 [0]
+MNOT 3 14 [0]
+MNOR2 14 16 13 [0]
+MNOT 1 12 [0]
+MNOR2 13 12 11 [0]
+MNOR2 11 15 10 [0]
+MNOT 10 9 [0]
+MNOT 4 8 [0]
+MNOR2 13 8 7 [0]
+MNOR2 7 11 6 [0]
+MNOT 6 5 [0]

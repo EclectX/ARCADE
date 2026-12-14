@@ -1,0 +1,13 @@
+// Metadata
+Description={TMSL Buffer and NOT Functions (NAND(A,1), AND(A,1))}
+Source={https://doi.org/10.1002/adma.201602418}
+Cycles={3}
+Crossbar_size={(4,2)}
+Inputs={}
+Outputs={}
+
+// Algorithm Description
+SET [0] [1, 3]
+RSET [0] [0, 2]
+TBUF 0 1 [0, 1]
+TNOT 0 1 [2, 3]

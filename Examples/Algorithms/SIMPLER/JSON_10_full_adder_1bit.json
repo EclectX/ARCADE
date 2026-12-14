@@ -1,0 +1,28 @@
+{
+    "Benchmark": "full_adder_1bit_10",
+    "Row size": 10,
+    "Number of Gates": 12,
+    "Inputs": "{A(0),B(1),Cin(2)}",
+    "Outputs": "{S(9),Cout(5)}",
+    "Number of Inputs": 3,
+    "Number of outputs": 2,
+    "Total cycles": 14,
+    "Reuse cycles": 2,
+    "Execution sequence": {
+        "T0": "Initialization(Ron){'INIT_CYCLE(3)','INIT_CYCLE(4)','INIT_CYCLE(5)','INIT_CYCLE(6)','INIT_CYCLE(7)','INIT_CYCLE(8)','INIT_CYCLE(9)'}",
+        "T1": "n6(9)=inv1{A(0)}",
+        "T2": "n7(8)=inv1{B(1)}",
+        "T3": "n8(7)=nor2{n7(8),n6(9)}",
+        "T4": "n9(6)=nor2{B(1),A(0)}",
+        "T5": "n10(5)=nor2{n9(6),n8(7)}",
+        "T6": "n11(4)=inv1{n10(5)}",
+        "T7": "n5(3)=inv1{Cin(2)}",
+        "T8": "Initialization(Ron){n6(9),n7(8),n9(6)}",
+        "T9": "n12(6)=nor2{n11(4),n5(3)}",
+        "T10": "n13(8)=nor2{n10(5),Cin(2)}",
+        "T11": "S(9)=nor2{n13(8),n12(6)}",
+        "T12": "Initialization(Ron){n5(3),n11(4),n10(5),n13(8)}",
+        "T13": "n15(8)=nor2{n12(6),n8(7)}",
+        "T14": "Cout(5)=inv1{n15(8)}"
+    }
+}

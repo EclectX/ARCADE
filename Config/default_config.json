@@ -1,0 +1,192 @@
+{
+    "CIRCUIT": {
+        "TIMINGS": {
+            "T_CYCLE": 2e-05,
+            "T_PULSE": 1e-05,
+            "T_RISE": 1e-09,
+            "T_FALL": 1e-09
+        },
+        "CROSSBAR": {
+            "W_INIT_ON": 3e-09,
+            "W_INIT_OFF": 0,
+            "W_INIT_OFFSET": 0,
+            "W_INIT_STD": 0,
+            "W_INIT_MAX_SIGMA": 3,
+            "1T1R": true,
+            "POLARITY_TOP_UP": true,
+            "PULL_RESISTOR": true,
+            "PULL_RESISTANCE": 40000.0,
+            "NETLIST_NAME": "vteam"
+        },
+        "SWITCHING": {
+            "SWITCH_MODEL_OPTIONS": [
+                "IDEAL",
+                "MOS"
+            ],
+            "SWITCH_MODEL": "IDEAL",
+            "IDEAL_PARAMS": {
+                "Ron": 1.0,
+                "Roff": 1e6,
+                "Vt": 0.5
+            },
+            "NMOS_PARAMS": {
+                "Vt": 0.5,
+                "KP": 1e6,
+                "LAMBDA": 0,
+                "L": 1e-6,
+                "W": 1e-6
+            }
+        },
+        "VOLTAGES": {
+            "V_GND": 0,
+            "V_SET": 2,
+            "V_RESET": -2,
+            "V_ENABLE": 1,
+            "V_MAGIC_NOT": 0.7,
+            "V_MAGIC_NOR": 0.8,
+            "V_MAGIC_NIMP_ANT": -0.9,
+            "V_MAGIC_NIMP_CONS": -0.45,
+            "V_FELIX_OR": 0.9,
+            "V_FELIX_NOR": 0.7,
+            "V_FELIX_MIN": 0.7,
+            "V_FELIX_NAND": 0.8,
+            "V_IMPLY_COND": 0.9,
+            "V_IMPLY_SET": 1,
+            "V_TMSL_VDD": -1,
+            "V_TMSL_R": -0.5,
+            "V_ISO_FACTOR": 0.5
+        }
+    },
+    "SIMULATION": {
+        "INPUTS": {
+            "OPTIONS": [
+                "ALL",
+                "MONTE_CARLO",
+                "LIST"
+            ],
+            "RUN_TYPE": "ALL",
+            "MONTE_CARLO_RUNS": 10,
+            "LIST_INPUTS": []
+        },
+        "SPICE": {
+            "TIMEOUT": 300,
+            "RELTOL": 0.001
+        },
+        "MODEL_VARIATION_OPTIONS": [
+            "NONE",
+            "SWEEP",
+            "EACH"
+        ],
+        "MODEL_VARIATION_TYPE": "NONE",
+        "MODEL_VARIATION_MAX_SIGMA": 3,
+        "MODEL_VARIATION_PARAMETERS": {
+            "v_off": 1,
+            "v_on": 1,
+            "R_off": 1,
+            "R_on": 1
+        },
+        "MODEL_PARAMETER": {
+            "v_off": {
+                "mean": 0.7,
+                "std": 0.0014
+            },
+            "v_on": {
+                "mean": -0.01,
+                "std": 0.0002
+            },
+            "R_off": {
+                "mean": 1000000.0,
+                "std": 100000.0
+            },
+            "R_on": {
+                "mean": 10000.0,
+                "std": 1000.0
+            },
+            "k_off": {
+                "mean": 0.01,
+                "std": 0.001
+            },
+            "k_on": {
+                "mean": -5e-10,
+                "std": 5e-11
+            },
+            "alpha_off": {
+                "mean": 3,
+                "std": 0.1
+            },
+            "alpha_on": {
+                "mean": 3,
+                "std": 0.1
+            },
+            "w_off": {
+                "mean": 3e-09,
+                "std": 3e-10
+            },
+            "w_on": {
+                "mean": 0,
+                "std": 3e-10
+            },
+            "w_c": {
+                "mean": 1e-10,
+                "std": 1e-11
+            },
+            "a_off": {
+                "mean": 3e-09,
+                "std": 3e-10
+            },
+            "a_on": {
+                "mean": 0,
+                "std": 3e-10
+            }
+        },
+        "W_INIT_VARIATION": false,
+        "W_INIT_RUNS": 1,
+        "PARALLEL": true,
+        "N_JOBS": 4
+    },
+    "ANALYSIS": {
+        "STATE_THRESHOLD": 0.66
+    },
+    "PLOTTING": {
+        "enable": false,
+        "fontsize": 20,
+        "label_fontsize": 22,
+        "fontfamily": "Times New Roman",
+        "x_offset_pc": 10,
+        "y_offset_pc": 10,
+        "transparent_bg": false,
+        "set_title": false,
+        "ignore_switches": true,
+        "ignore_resistors": true,
+        "fig_type": ".svg",
+        "colormap": "viridis",
+        "set_grid": true,
+        "wv_legend": true,
+        "wv_legend_loc": "center left",
+        "wv_legend_fontsize": 18,
+        "wv_highlight_fails": true,
+        "wv_lstyles": [
+            "-",
+            "--",
+            "-.",
+            ":"
+        ],
+        "wv_colors": [
+            "#1f77b4",
+            "#2ca02c",
+            "#ff7f0e",
+            "#9467bd",
+            "#8c564b",
+            "#17becf"
+        ],
+        "wv_linewidth": 4
+    },
+    "DEBUG": {
+        "PLOT_WAVEFORMS": false,
+        "PLOT_CONTROLS": false,
+        "PLOT_INTERNALS": false,
+        "PLOT_CURRENTS": false,
+        "PLOT_ENERGIES": false,
+        "LOGLEVEL": "CRITICAL"
+    }
+}

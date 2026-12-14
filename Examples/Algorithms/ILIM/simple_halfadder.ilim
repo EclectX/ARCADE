@@ -1,0 +1,15 @@
+// Metadata
+Description={SIMPLE Magic HalfAdder}
+Source={https://doi.org/10.1109/ICCAD.2017.8203782}
+Cycles={6}
+Crossbar_size={(3, 3)}
+Inputs={A=(0,0), B=(0,1)}
+Outputs={Sum=(2,2), Cout=(1,2)}
+
+// Algorithm Description
+SET [2]  [0]
+SET [0, 1, 2]  [1]
+SET [0, 1, 2]  [2]
+MNOT.T 0 1 [0, 1]
+MNOR2 0 1 2 [0, 1]
+MNOR2.T 0 1 2 [2]
